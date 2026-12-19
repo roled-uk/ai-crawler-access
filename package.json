@@ -1,0 +1,14 @@
+{
+  "name": "ai-crawler-access",
+  "version": "1.0.0",
+  "description": "Report AI crawler access under a site's robots.txt rules.",
+  "type": "module",
+  "license": "MIT",
+  "repository": "github:roled-uk/ai-crawler-access",
+  "bin": {
+    "ai-crawler-access": "bin/ai-crawler-access.js"
+  },
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "files": ["bin/", "src/", "LICENSE", "SECURITY.md"]
+}
